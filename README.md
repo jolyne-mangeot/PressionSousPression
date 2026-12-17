@@ -28,4 +28,5 @@ For this game we were a team of 7 people, all working from 42_Marseille :
 
 We still all participated in the global conception, imagination of the gameplay and visuals, and always worked together !
 
-No AI was used to generate any code nor asset for this project.
+> [!NOTE]
+> No AI was used to generate any code nor asset for this project.
